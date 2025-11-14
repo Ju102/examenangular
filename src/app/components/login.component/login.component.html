@@ -1,0 +1,10 @@
+<div class="container py-5">
+    <form class="bg-primary rounded-2 ms-auto me-auto w-50 p-4" #loginForm="ngForm">
+        <h3 class="fw-bold">LOGIN</h3>
+        <label class="form-label">Introduce tu email: </label>
+        <input class="form-control" type="text" placeholder="Introduce tu email" name="cajaemail" #cajaemail>
+        <label class="form-label">Introduce tu password: </label>
+        <input class="form-control" type="text" placeholder="Introduce tu password" name="cajapassword" #cajapassword>
+        <button class="btn btn-success mt-2" (click)="tryLogin()">Iniciar Sesión</button>
+    </form>
+</div>
